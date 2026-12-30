@@ -1,0 +1,270 @@
+{
+  "uid" : "ab17fc5a4eb3bca4b216b548c7f9fcbc",
+  "name" : "timeline",
+  "children" : [ {
+    "name" : "runnervmqxpcs",
+    "children" : [ {
+      "name" : "2846@runnervmqxpcs.TestNG-test=login-testcases-3(23)",
+      "children" : [ {
+        "name" : "initDriver",
+        "uid" : "5d974773f76dce7f",
+        "parentUid" : "a800bd8f4a4c441b887353792d2f2549",
+        "status" : "broken",
+        "time" : {
+          "start" : 1798633781481,
+          "stop" : 1798633781482,
+          "duration" : 1
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "verifyIsSearchFieldReturnCorrectDashboard",
+        "uid" : "9619dd707aec3d77",
+        "parentUid" : "a800bd8f4a4c441b887353792d2f2549",
+        "status" : "skipped",
+        "time" : {
+          "start" : 1798633781490,
+          "stop" : 1798633781490,
+          "duration" : 0
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "a800bd8f4a4c441b887353792d2f2549"
+    }, {
+      "name" : "2846@runnervmqxpcs.TestNG-PoolService-1(26)",
+      "children" : [ {
+        "name" : "initDriver",
+        "uid" : "856ec247b5a1b728",
+        "parentUid" : "0ab6d9cf0d55dea2143606fa3b1a08d6",
+        "status" : "broken",
+        "time" : {
+          "start" : 1798633781485,
+          "stop" : 1798633781485,
+          "duration" : 0
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "verifyIsUserCannotLoginWithWrongCredentials",
+        "uid" : "4b2c04ca3f16e112",
+        "parentUid" : "0ab6d9cf0d55dea2143606fa3b1a08d6",
+        "status" : "skipped",
+        "time" : {
+          "start" : 1798633781488,
+          "stop" : 1798633781488,
+          "duration" : 0
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "User(username=user2, password=wrongpass)" ]
+      } ],
+      "uid" : "0ab6d9cf0d55dea2143606fa3b1a08d6"
+    }, {
+      "name" : "2846@runnervmqxpcs.TestNG-PoolService-3(28)",
+      "children" : [ {
+        "name" : "verifyIsUserCannotLoginWithWrongCredentials",
+        "uid" : "ac2bfe549d352e13",
+        "parentUid" : "69c1790273d8da5db169d6f98ccaac15",
+        "status" : "failed",
+        "time" : {
+          "start" : 1798633730950,
+          "stop" : 1798633761850,
+          "duration" : 30900
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "User(username=admin2, password=admin1234)" ]
+      } ],
+      "uid" : "69c1790273d8da5db169d6f98ccaac15"
+    }, {
+      "name" : "2846@runnervmqxpcs.TestNG-PoolService-2(27)",
+      "children" : [ {
+        "name" : "initDriver",
+        "uid" : "1982e78a11218d6c",
+        "parentUid" : "bd548d42c433e4cc76ca914a08cb75ab",
+        "status" : "broken",
+        "time" : {
+          "start" : 1798633781480,
+          "stop" : 1798633781480,
+          "duration" : 0
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "verifyIsUserCannotLoginWithWrongCredentials",
+        "uid" : "314c1fe092d35637",
+        "parentUid" : "bd548d42c433e4cc76ca914a08cb75ab",
+        "status" : "skipped",
+        "time" : {
+          "start" : 1798633781483,
+          "stop" : 1798633781484,
+          "duration" : 1
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "User(username=admin1, password=admin123)" ]
+      } ],
+      "uid" : "bd548d42c433e4cc76ca914a08cb75ab"
+    }, {
+      "name" : "2846@runnervmqxpcs.TestNG-test=login-testcases-1(21)",
+      "children" : [ {
+        "name" : "initDriver",
+        "uid" : "9d9665bd42acc5cb",
+        "parentUid" : "a8638048c51c94d7867ca0bee9572a21",
+        "status" : "broken",
+        "time" : {
+          "start" : 1798633781480,
+          "stop" : 1798633781480,
+          "duration" : 0
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "verifyIsAppLoaded",
+        "uid" : "e686170c0b79658c",
+        "parentUid" : "a8638048c51c94d7867ca0bee9572a21",
+        "status" : "skipped",
+        "time" : {
+          "start" : 1798633781483,
+          "stop" : 1798633781484,
+          "duration" : 1
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "a8638048c51c94d7867ca0bee9572a21"
+    }, {
+      "name" : "2846@runnervmqxpcs.TestNG-test=login-testcases-3(43)",
+      "children" : [ {
+        "name" : "testUpdateDashboard",
+        "uid" : "9f44d1a0946b7fc1",
+        "parentUid" : "d4073f29fb42112dacb8a584e4bad907",
+        "status" : "skipped",
+        "time" : {
+          "start" : 1798633797995,
+          "stop" : 1798633797995,
+          "duration" : 0
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "setUp",
+        "uid" : "a17a56e110a9ea72",
+        "parentUid" : "d4073f29fb42112dacb8a584e4bad907",
+        "status" : "broken",
+        "time" : {
+          "start" : 1798633797992,
+          "stop" : 1798633797992,
+          "duration" : 0
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "d4073f29fb42112dacb8a584e4bad907"
+    }, {
+      "name" : "2846@runnervmqxpcs.TestNG-PoolService-0(25)",
+      "children" : [ {
+        "name" : "verifyIsUserCannotLoginWithWrongCredentials",
+        "uid" : "a3e0f1eb831753cf",
+        "parentUid" : "04145b58614f99566670da1b0dae7900",
+        "status" : "failed",
+        "time" : {
+          "start" : 1798633765448,
+          "stop" : 1798633796385,
+          "duration" : 30937
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "User(username=user1, password=pass123)" ]
+      } ],
+      "uid" : "04145b58614f99566670da1b0dae7900"
+    }, {
+      "name" : "2846@runnervmqxpcs.TestNG-test=login-testcases-2(42)",
+      "children" : [ {
+        "name" : "setUp",
+        "uid" : "ffbf43b55a01b66a",
+        "parentUid" : "4a365d4101012fcf7e73fdd10ac44a05",
+        "status" : "broken",
+        "time" : {
+          "start" : 1798633797993,
+          "stop" : 1798633797994,
+          "duration" : 1
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "testRequiredFieldValidationOfDashboardCreation",
+        "uid" : "e6029e2d82445d26",
+        "parentUid" : "4a365d4101012fcf7e73fdd10ac44a05",
+        "status" : "skipped",
+        "time" : {
+          "start" : 1798633797997,
+          "stop" : 1798633797997,
+          "duration" : 0
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "4a365d4101012fcf7e73fdd10ac44a05"
+    }, {
+      "name" : "2846@runnervmqxpcs.TestNG-test=login-testcases-1(41)",
+      "children" : [ {
+        "name" : "testCreateDashboard",
+        "uid" : "5d1a63fe5dd5236e",
+        "parentUid" : "5f0258c77e06e9e6ece3ff5baf9984e2",
+        "status" : "skipped",
+        "time" : {
+          "start" : 1798633797996,
+          "stop" : 1798633797996,
+          "duration" : 0
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "setUp",
+        "uid" : "aa40c319235c3974",
+        "parentUid" : "5f0258c77e06e9e6ece3ff5baf9984e2",
+        "status" : "broken",
+        "time" : {
+          "start" : 1798633797992,
+          "stop" : 1798633797992,
+          "duration" : 0
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "5f0258c77e06e9e6ece3ff5baf9984e2"
+    }, {
+      "name" : "2846@runnervmqxpcs.TestNG-PoolService-4(29)",
+      "children" : [ {
+        "name" : "verifyIsUserCannotLoginWithWrongCredentials",
+        "uid" : "7d99579afe4fedf1",
+        "parentUid" : "9a55d25442b85d3c69db2d1f61718c13",
+        "status" : "failed",
+        "time" : {
+          "start" : 1798633695778,
+          "stop" : 1798633727037,
+          "duration" : 31259
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "User(username=admin3, password=admin12345)" ]
+      } ],
+      "uid" : "9a55d25442b85d3c69db2d1f61718c13"
+    } ],
+    "uid" : "dfc322486ddcf6e7a8946facd6a2cf79"
+  } ]
+}
